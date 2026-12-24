@@ -1,0 +1,12 @@
+{
+  "competition": "best-open-world-game-20261224-0000",
+  "game": "SALTLIGHT — an open world of eight tidal islands",
+  "view": { "width": 1280, "height": 720 },
+  "screenshots": [
+    { "file": "screenshots/01-the-light-keepers-round.png", "scene": "task", "cover": true, "shows": "world + character mid-wade at flood tide, Mirror Pans landmark banner, active task The Light-Keeper's Round, minimap, Dune Glider station, HUD census footer" },
+    { "file": "screenshots/02-tide-skiff-at-brinegate-light.png", "scene": "fleet", "cover": false, "shows": "Tide Skiff vehicle + Brinegate Light landmark + The Harbour Mile route, active task Bones of the Arch, vehicle speed readout, minimap, census footer" },
+    { "file": "screenshots/03-map-of-the-saltmere.png", "scene": "map", "cover": false, "shows": "the full map: 8 named regions, 16 landmarks, 18 routes (10 tidal causeways), traveller, waypoint, legend, stats" },
+    { "file": "screenshots/04-wick-the-keeper-journal.png", "scene": "journal", "cover": false, "shows": "the character Wick, 16 relics, 8 tasks, stats and titles" }
+  ],
+  "how_to_capture": "node work/cdp_shot.mjs <outdir> http://127.0.0.1:8151 hero,map,journal,task,fleet,title (scenes are deterministic via ?shot=<name>&seed=7)"
+}
