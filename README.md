@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/best-open-world-game-20261224-0000/acfauji/saltlight/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
 [![reward](https://make.fun/badge/best-open-world-game-20261224-0000/acfauji/saltlight/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
 
-**SALTLIGHT: the tide turns the Saltmere's channels into walls or roads.** Every channel fills and drains on a 120-second tide: at low water the causeways open to any pair of feet, and as the flood rises you must outrun it, ford in a Dune Glider or Lamp Cart, or board the Tide Skiff that alone sails high water. **8 regions, 16 named landmarks, 16 relics, 8 tasks, 3 vehicles, 18 routes, 10 tidal causeways.**
+**SALTLIGHT — the tide decides where you can walk: under 0.40 channels are wet salt to walk, over 0.72 only the Tide Skiff crosses.** Every channel fills and drains on a 120-second tide: at low water the causeways open to any pair of feet, and as the flood rises you must outrun it, ford in a Dune Glider or Lamp Cart, or board the Tide Skiff that alone sails high water. **8 regions, 16 named landmarks, 16 relics, 8 tasks, 3 vehicles, 18 routes, 10 tidal causeways.**
 
 An open-world game in the browser, played with keyboard and mouse. Plain static files, ES modules, no build step, no network request, no image files: every island, landmark, vehicle and glyph is drawn from code.
 
