@@ -1,7 +1,7 @@
 // SALTLIGHT — the entry point: wires input to the world, runs the fixed-step
 // simulation, and paints the active screen (title, world, map or journal).
 
-import { VIEW, WORLD, STEP, PALETTE, FONT, overlapsHud } from './config.js';
+import { VIEW, WORLD, STEP, PALETTE, FONT, CENSUS, overlapsHud } from './config.js';
 import {
   createWorld, isChannel, canStand, EVENT_BLOCKED_WATER,
 } from './world.js';
@@ -59,7 +59,7 @@ function say(text) {
 function updateStatus() {
   const s = world.state;
   const phase = tidePhase(s.time);
-  say(`${phase.name}. Relics ${s.relics.size}/16. Tasks ${s.questsDone.size}/8. Screen: ${screen}.`);
+  say(`${phase.name}. Relics ${s.relics.size}/${CENSUS.relics}. Tasks ${s.questsDone.size}/${CENSUS.tasks}. Screen: ${screen}.`);
 }
 
 const MOVE = {

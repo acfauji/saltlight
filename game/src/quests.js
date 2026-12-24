@@ -1,5 +1,6 @@
-// The eight tasks of the Saltmere, one per region. Each task is built from the
-// two relics of its region: gather both and the task closes.
+// The twelve tasks of the Saltmere: eight of one region, one per island, and four
+// that cross the water between two regions. Each task is built from two relics:
+// gather both and the task closes.
 //
 // A task is never handed in: the world watches what the traveller carries and
 // where they have been, so a task completes the moment its relics are in hand.
@@ -44,6 +45,26 @@ export const QUESTS = [
     id: 'long-lanterns-answer', title: "The Long Lantern's Answer", region: 'moonfrost',
     giver: 'long-lantern', relics: ['frost-wick', 'spire-chime'], titleEarned: 'Lamp-Carrier',
     summary: 'Take the Frost Wick from the Long Lantern and answer the hum of the Moonfrost Spire with its chime.',
+  },
+  {
+    id: 'tide-table', title: 'The Tide Table', region: null, scope: 'Brinegate to Glasswake',
+    giver: 'weighhouse', relics: ['brass-weight', 'salt-rake'], titleEarned: 'Tide-Setter',
+    summary: 'Weigh the salt at the Weighhouse, then carry the Salt Rake across the causeway to the Salt Gardens before the water turns.',
+  },
+  {
+    id: 'the-bone-song', title: 'The Bone Song', region: null, scope: 'Marrow to Coral',
+    giver: 'rib-field', relics: ['rib-flute', 'warm-pearl'], titleEarned: 'Bone-Singer',
+    summary: 'Play the flute from the Rib Field all the way to the Warm Spring in the Coral Shallows.',
+  },
+  {
+    id: 'the-mills-answer', title: "The Mill's Answer", region: null, scope: 'Mangrove to Basalt',
+    giver: 'tide-mill', relics: ['mill-gear', 'echo-stone'], titleEarned: 'Mill-Wright',
+    summary: 'Take the gear from the Tide Mill to the Echo Wells and shout the old wheel back into motion.',
+  },
+  {
+    id: 'the-glass-lens', title: 'The Glass Lens', region: null, scope: 'Ember to Moonfrost',
+    giver: 'ember-bellows', relics: ['bellows-handle', 'ice-lens'], titleEarned: 'Lens-Grinder',
+    summary: 'Gather the Bellows Handle at the Ember Bellows and the Ice Lens from the Icehouse, and grind the lens between them.',
   },
 ];
 

@@ -8,7 +8,7 @@
 import { WORLD, WALKER, CHANNELS, FOOT_TERRAIN, START } from './config.js';
 import { LANDMARKS, landmarkById } from './landmarks.js';
 import { RELICS, relicForLandmark } from './items.js';
-import { QUESTS, questForRegion, questProgress } from './quests.js';
+import { QUESTS, questProgress } from './quests.js';
 import { VEHICLE_STATIONS, kindOf, stationAt, vehicleSpeed } from './vehicles.js';
 import { regionAt } from './regions.js';
 import { tideLevel, tidePhase, channelsOpen } from './tide.js';
@@ -166,16 +166,17 @@ export function createWorld() {
       state.relics.add(relic.id);
       events |= EVENT_RELIC;
       announce(`Relic found: ${relic.name}. ${relic.blurb}`, 'relic');
-      const quest = questForRegion(lm.region);
-      if (quest && !state.questsDone.has(quest.id)) {
-        const done = questProgress(quest, state.relics);
-        if (done >= quest.relics.length) {
+      for (const quest of QUESTS) {
+        if (state.questsDone.has(quest.id)) continue;
+        if (questProgress(quest, state.relics) >= quest.relics.length) {
           state.questsDone.add(quest.id);
           events |= EVENT_QUEST;
           announce(`Task complete: ${quest.title}. You are now a ${quest.titleEarned}.`, 'quest');
-          const next = QUESTS.find((q) => !state.questsDone.has(q.id));
-          state.activeQuest = next ? next.id : null;
         }
+      }
+      if (events & EVENT_QUEST) {
+        const next = QUESTS.find((q) => !state.questsDone.has(q.id));
+        state.activeQuest = next ? next.id : null;
       }
     }
     return events;

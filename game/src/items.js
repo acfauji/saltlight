@@ -1,5 +1,5 @@
-// The sixteen relics, one at every landmark. Gathering the two relics of a
-// region completes that region's task. Each relic has a shape and colour so
+// The twenty-four relics, one at every landmark. Gathering a task's relics
+// closes that task. Each relic has a shape and colour so
 // the inventory can draw it without any image file.
 
 export const RELICS = [
@@ -35,6 +35,22 @@ export const RELICS = [
     blurb: 'A wick of blue ice from the Long Lantern, burning without heat.' },
   { id: 'spire-chime', name: 'The Spire Chime', landmark: 'moonfrost-spire', glyph: '✧', color: '#5f86b0',
     blurb: 'A chime of blue ice that rings once whenever the tide turns.' },
+  { id: 'brass-weight', name: 'The Brass Weight', landmark: 'weighhouse', glyph: '⚖', color: '#b9832f',
+    blurb: 'A brass salt-weight stamped with the old quay mark. It is heavier than it looks.' },
+  { id: 'salt-rake', name: 'The Salt Rake', landmark: 'salt-gardens', glyph: '⚒', color: '#6fb6b2',
+    blurb: 'A wooden rake with salt still caught in its teeth, white as frost in the sun.' },
+  { id: 'rib-flute', name: 'The Rib Flute', landmark: 'rib-field', glyph: '♫', color: '#c98b3a',
+    blurb: 'A hollow rib with three holes. The wind plays it whether you lift it or not.' },
+  { id: 'mill-gear', name: 'The Mill Gear', landmark: 'tide-mill', glyph: '⚙', color: '#3f7a58',
+    blurb: 'A cog of green oak from the Tide Mill, wet with salt and still turning.' },
+  { id: 'echo-stone', name: 'The Echo Stone', landmark: 'echo-wells', glyph: '◉', color: '#6b6685',
+    blurb: 'A black stone that repeats any word said over it, once, in a different voice.' },
+  { id: 'warm-pearl', name: 'The Warm Pearl', landmark: 'warm-spring', glyph: '◍', color: '#e2766e',
+    blurb: 'A pearl from the warm pool, pink as dawn and warm as a hand.' },
+  { id: 'bellows-handle', name: 'The Bellows Handle', landmark: 'ember-bellows', glyph: '❋', color: '#c6542c',
+    blurb: 'A copper handle worn to a shine by a hundred years of breathing fire.' },
+  { id: 'ice-lens', name: 'The Ice Lens', landmark: 'icehouse', glyph: '◊', color: '#7b9fc4',
+    blurb: 'A lens of clear blue ice that makes the whole island look warmer.' },
 ];
 
 export function relicById(id) {

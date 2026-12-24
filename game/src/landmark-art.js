@@ -1,9 +1,11 @@
-// Everything that stands on the ground: the sixteen landmark icons, the nine
-// vehicle stations, the three vehicles and the traveller. Every shape is drawn
-// from code; no image file is ever loaded.
+// Everything that stands on the ground: the sixteen core landmark icons (the
+// eight more live in landmark-icons.js), the twelve vehicle stations, the four
+// vehicles and the traveller. Every shape is drawn from code; no image file is
+// ever loaded.
 
 import { FONT, PALETTE } from './config.js';
 import { kindOf } from './vehicles.js';
+import { drawExtraIcon } from './landmark-icons.js';
 
 function plate(ctx, x, y, text, size, color, bg) {
   ctx.save();
@@ -487,6 +489,7 @@ export function drawIcon(ctx, kind, tone, time) {
       break;
     }
     default:
+      drawExtraIcon(ctx, kind, tone, time);
       break;
   }
   ctx.restore();
@@ -597,6 +600,46 @@ export function drawVehicle(ctx, kindId, x, y, options) {
     ctx.beginPath();
     ctx.arc(-24, 20, 8, 0, Math.PI * 2);
     ctx.arc(20, 20, 8, 0, Math.PI * 2);
+    ctx.fill();
+  } else if (kindId === 'kite') {
+    ctx.fillStyle = kind.color;
+    ctx.strokeStyle = PALETTE.ink;
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.moveTo(-42, 2);
+    ctx.lineTo(30, 2);
+    ctx.lineTo(44, -6);
+    ctx.lineTo(30, 14);
+    ctx.lineTo(-42, 14);
+    ctx.closePath();
+    ctx.fill();
+    ctx.stroke();
+    // the kite sail on its mast
+    ctx.strokeStyle = PALETTE.ink;
+    ctx.lineWidth = 4;
+    ctx.beginPath();
+    ctx.moveTo(-4, 4);
+    ctx.lineTo(-4, -54);
+    ctx.stroke();
+    ctx.fillStyle = kind.accent;
+    ctx.beginPath();
+    ctx.moveTo(-4, -58);
+    ctx.lineTo(42, -30);
+    ctx.lineTo(-4, -12);
+    ctx.closePath();
+    ctx.fill();
+    ctx.stroke();
+    ctx.fillStyle = kind.color;
+    ctx.beginPath();
+    ctx.moveTo(-4, -58);
+    ctx.lineTo(-34, -36);
+    ctx.lineTo(-4, -22);
+    ctx.closePath();
+    ctx.fill();
+    ctx.stroke();
+    ctx.fillStyle = '#f2c14e';
+    ctx.beginPath();
+    ctx.arc(-32, 8, 4, 0, Math.PI * 2);
     ctx.fill();
   } else {
     ctx.fillStyle = kind.color;

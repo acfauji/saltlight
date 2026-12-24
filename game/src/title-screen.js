@@ -43,7 +43,7 @@ export function drawTitleScreen(ctx, time, started) {
   ctx.fillText('An open world of eight tidal islands', 84, 196);
   ctx.font = `19px ${FONT.body}`;
   ctx.fillStyle = PALETTE.inkSoft;
-  ctx.fillText('Walk, sail, glide and drive a whole saltwater world as its tide rises and falls.', 84, 240);
+  ctx.fillText('Walk, sail, glide, kite and drive a whole saltwater world as its tide rises and falls.', 84, 240);
 
   // the law panel
   ctx.fillStyle = 'rgba(255, 252, 240, 0.9)';
@@ -74,14 +74,14 @@ export function drawTitleScreen(ctx, time, started) {
   ctx.font = `16px ${FONT.body}`;
   ctx.fillText(CONTROLS, 84, 484);
   ctx.font = `15px ${FONT.body}`;
-  ctx.fillText('Find both relics of a region to close its task. Click the map (M) to set a waypoint.', 84, 512);
+  ctx.fillText('Find the two relics of any task to close it. Click the map (M) to set a waypoint.', 84, 512);
 
   // a row of landmark icons on the shore
   const icons = [
     ['lighthouse', '#2f8f9d', 880],
     ['bell', '#b98a33', 980],
     ['arch', '#a9713a', 1080],
-    ['roots', '#3f7a58', 1180],
+    ['weighhouse', '#b9832f', 1180],
   ];
   for (const [kind, tone, x] of icons) {
     ctx.save();
@@ -94,6 +94,11 @@ export function drawTitleScreen(ctx, time, started) {
   ctx.translate(840, 600);
   ctx.scale(0.72, 0.72);
   drawIcon(ctx, 'clock', '#c9806f', time);
+  ctx.restore();
+  ctx.save();
+  ctx.translate(1270, 600);
+  ctx.scale(0.5, 0.5);
+  drawIcon(ctx, 'spire', '#5f86b0', time);
   ctx.restore();
 
   const pulse = 0.65 + 0.35 * Math.sin(time * 3);

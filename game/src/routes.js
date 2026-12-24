@@ -1,6 +1,6 @@
-// The eighteen named routes of the Saltmere, drawn as pale stepped tracks with
-// signposts at both ends. Ten of them cross a channel: those are the tidal
-// causeways, open to the walker at low water and to the skiff at any tide.
+// The twenty-seven named routes of the Saltmere, drawn as pale stepped tracks
+// with signposts at both ends. Thirteen of them cross a channel: those are the
+// tidal causeways, open to the walker at low water and to the skiff at any tide.
 
 export const ROUTES = [
   { id: 'harbour-mile', name: 'The Harbour Mile', points: [[1060, 760], [800, 1050], [560, 1380]] },
@@ -21,6 +21,15 @@ export const ROUTES = [
   { id: 'half-moon-crossing', name: 'The Half-Moon Crossing', points: [[2760, 1350], [2760, 1800], [2760, 2200], [2760, 2860]], causeway: true },
   { id: 'ember-crossing', name: 'The Ember Crossing', points: [[4400, 1500], [4420, 1850], [4430, 2200], [4200, 2600], [3620, 2860]], causeway: true },
   { id: 'far-crossing', name: 'The Far Crossing', points: [[6020, 1300], [5800, 1800], [5550, 2200], [5200, 2840]], causeway: true },
+  { id: 'weighhouse-road', name: 'The Weighhouse Road', points: [[1060, 760], [1150, 1250], [1150, 1750]] },
+  { id: 'salt-gardens-causeway', name: 'The Salt Gardens Causeway', points: [[560, 1380], [900, 1600], [1400, 1700], [1800, 1650]], causeway: true },
+  { id: 'rib-track', name: 'The Rib Track', points: [[4400, 1500], [4150, 1700], [3900, 1880]] },
+  { id: 'mill-causeway', name: 'The Mill Causeway', points: [[4400, 1500], [4700, 1620], [5200, 1750]], causeway: true },
+  { id: 'mill-stair', name: 'The Mill Stair', points: [[5200, 800], [5200, 1250], [5200, 1750]] },
+  { id: 'echo-road', name: 'The Echo Road', points: [[700, 2760], [900, 2700], [1100, 2650]] },
+  { id: 'warm-crossing', name: 'The Warm Crossing', points: [[1100, 2650], [1500, 2700], [1900, 2750]], causeway: true },
+  { id: 'bellows-road', name: 'The Bellows Road', points: [[3620, 2860], [3800, 2750], [3950, 2650]] },
+  { id: 'icehouse-way', name: 'The Icehouse Way', points: [[6000, 3740], [5650, 3850], [5300, 3900]] },
 ];
 
 export const CAUSEWAYS = ROUTES.filter((r) => r.causeway);

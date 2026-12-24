@@ -80,12 +80,12 @@ export const THEME = {
 /** The census printed on the HUD, the map and the journal. */
 export const CENSUS = {
   regions: 8,
-  landmarks: 16,
-  relics: 16,
-  tasks: 8,
-  vehicles: 3,
-  routes: 18,
-  causeways: 10,
+  landmarks: 24,
+  relics: 24,
+  tasks: 12,
+  vehicles: 4,
+  routes: 27,
+  causeways: 13,
 };
 
 /** The HUD cards in screen pixels. World labels (landmark plates, route
@@ -110,6 +110,7 @@ export const VEHICLE_SPEED = {
   skiff: { land: 92, channel: 310 },
   glider: { land: 295, channel: 165 },
   cart: { land: 236, channel: 118 },
+  kite: { land: 205, channel: 250 },
 };
 
 /** Terrain pace multipliers on foot: sand drags, marsh holds, roads help. */

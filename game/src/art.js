@@ -1,5 +1,5 @@
 // Terrain painting: the eight islands, their textures, the tidal channels,
-// and the eighteen named routes. Everything is drawn from code with the
+// and the twenty-seven named routes. Everything is drawn from code with the
 // seeded random generator, so a fresh load paints the same Saltmere.
 
 import { WORLD, COLUMNS, ROWS, CHANNELS, PALETTE, FONT, overlapsHud } from './config.js';

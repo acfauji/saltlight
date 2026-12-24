@@ -1,5 +1,5 @@
 // The full map screen (M): the whole Saltmere in one frame — eight named
-// regions, sixteen landmarks, eighteen routes, the traveller, and a legend.
+// regions, twenty-four landmarks, twenty-seven routes, the traveller, and a legend.
 // Clicking on the map sets a waypoint in the world. A dark ink header and
 // sidebar frame the bright chart.
 
@@ -257,7 +257,7 @@ export function drawMapScreen(ctx, world, time) {
   // stats
   ctx.fillStyle = THEME.onPanel;
   ctx.font = `700 14px ${FONT.body}`;
-  ctx.fillText(`Relics ${state.relics.size}/16 · Tasks ${state.questsDone.size}/8 · ${Math.round(state.distanceWalked / 10)} m walked`, sx0, SIDEBAR.y + 546);
+  ctx.fillText(`Relics ${state.relics.size}/${CENSUS.relics} · Tasks ${state.questsDone.size}/${CENSUS.tasks} · ${Math.round(state.distanceWalked / 10)} m walked`, sx0, SIDEBAR.y + 546);
   ctx.restore();
   void time;
   void QUESTS;

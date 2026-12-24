@@ -1,10 +1,12 @@
-// The three vehicles of the Saltmere and the nine places they are moored.
+// The four vehicles of the Saltmere and the twelve places they are moored.
 //
 // On foot the channels are a wall at high tide. A vehicle is the way across:
 //   - Tide Skiff  : fastest in a channel at any tide (310), slow on land (92)
 //   - Dune Glider : fastest on open land (295), can ford a channel (165)
 //   - Lamp Cart   : steady on land (236), carries a lantern that reads signposts
 //                     from further away; fords a channel slowly (118)
+//   - Salt Kite   : the all-tide sailer: 250 in a channel, 205 on land, never
+//                     stranded at either tide (205 land / 250 channel)
 
 export const VEHICLE_KINDS = {
   skiff: {
@@ -22,6 +24,11 @@ export const VEHICLE_KINDS = {
     verb: 'Drive', landSpeed: 236, channelSpeed: 118,
     line: 'Steady on the roads; its lantern spots landmarks from further.',
   },
+  kite: {
+    id: 'kite', name: 'Salt Kite', color: '#6a4c93', accent: '#f7f1df',
+    verb: 'Sail', landSpeed: 205, channelSpeed: 250,
+    line: 'The all-tide sailer: quick on land and quick in the channel.',
+  },
 };
 
 export const VEHICLE_STATIONS = [
@@ -34,6 +41,9 @@ export const VEHICLE_STATIONS = [
   { id: 'glider-orchard', kind: 'glider', x: 4300, y: 3680, region: 'ember' },
   { id: 'cart-lantern', kind: 'cart', x: 5330, y: 2980, region: 'moonfrost' },
   { id: 'skiff-firefly', kind: 'skiff', x: 5930, y: 1440, region: 'mangrove' },
+  { id: 'kite-gardens', kind: 'kite', x: 2050, y: 1400, region: 'glasswake' },
+  { id: 'kite-mill', kind: 'kite', x: 5420, y: 1620, region: 'mangrove' },
+  { id: 'kite-icehouse', kind: 'kite', x: 5560, y: 3780, region: 'moonfrost' },
 ];
 
 export function stationAt(x, y, radius) {

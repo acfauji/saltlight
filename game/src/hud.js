@@ -143,7 +143,7 @@ export function drawHud(ctx, world, time) {
   ctx.fillText(region.name, 34, 62);
   ctx.font = `16px ${FONT.body}`;
   ctx.fillStyle = THEME.onPanelSoft;
-  ctx.fillText(`Relics ${state.relics.size}/16 · Landmarks ${state.discovered.size}/16 · Tasks ${state.questsDone.size}/8`, 34, 88);
+  ctx.fillText(`Relics ${state.relics.size}/${CENSUS.relics} · Landmarks ${state.discovered.size}/${CENSUS.landmarks} · Tasks ${state.questsDone.size}/${CENSUS.tasks}`, 34, 88);
   ctx.font = `700 17px ${FONT.body}`;
   ctx.fillStyle = THEME.accent;
   ctx.fillText(`${phase.name}  ·  ${formatClock(phase.toTurn)} to ${phase.nextName}`, 34, 114);
@@ -227,7 +227,7 @@ export function drawHud(ctx, world, time) {
   } else {
     ctx.fillStyle = THEME.onPanel;
     ctx.font = `700 22px ${FONT.display}`;
-    ctx.fillText('All eight tasks complete', 34, 520);
+    ctx.fillText(`All ${CENSUS.tasks} tasks complete`, 34, 520);
     ctx.font = `16px ${FONT.body}`;
     ctx.fillStyle = THEME.onPanelSoft;
     ctx.fillText('The Saltmere has nothing left to ask of you.', 34, 556);

@@ -1,5 +1,6 @@
-// The sixteen named landmarks of the Saltmere, two in every region. Each one
-// is drawn from a distinct icon kind in landmark-art.js and holds one relic.
+// The twenty-four named landmarks of the Saltmere, three in every region. Each one
+// is drawn from a distinct icon kind in landmark-art.js (the extra kinds live in
+// landmark-icons.js) and holds one relic.
 
 export const LANDMARKS = [
   {
@@ -81,6 +82,46 @@ export const LANDMARKS = [
     id: 'moonfrost-spire', name: 'Moonfrost Spire', region: 'moonfrost', x: 6000, y: 3740,
     icon: 'spire', tone: '#5f86b0',
     blurb: 'A spire of blue ice that hums when the tide turns.',
+  },
+  {
+    id: 'weighhouse', name: 'The Weighhouse', region: 'brinegate', x: 1150, y: 1750,
+    icon: 'weighhouse', tone: '#b9832f',
+    blurb: 'A salt-weighing house on the old quay road. Its scales still swing to the last cart.',
+  },
+  {
+    id: 'salt-gardens', name: 'The Salt Gardens', region: 'glasswake', x: 1800, y: 1650,
+    icon: 'saltgarden', tone: '#6fb6b2',
+    blurb: 'Raked beds of salt that flower white at low water and mirror the sky at high.',
+  },
+  {
+    id: 'rib-field', name: 'The Rib Field', region: 'marrow', x: 3900, y: 1880,
+    icon: 'ribs', tone: '#c98b3a',
+    blurb: 'A field of white ribs half buried in dune, each one a different note in the wind.',
+  },
+  {
+    id: 'tide-mill', name: 'The Tide Mill', region: 'mangrove', x: 5200, y: 1750,
+    icon: 'tidemill', tone: '#3f7a58',
+    blurb: 'A mill wheel that turns only when the tide turns, grinding salt to flour.',
+  },
+  {
+    id: 'echo-wells', name: 'The Echo Wells', region: 'basalt', x: 1100, y: 2650,
+    icon: 'wells', tone: '#6b6685',
+    blurb: 'Three wells cut into the basalt. Shout down one and the others answer.',
+  },
+  {
+    id: 'warm-spring', name: 'The Warm Spring', region: 'coral', x: 1900, y: 2750,
+    icon: 'spring', tone: '#e2766e',
+    blurb: 'A warm pool in the coral that steams at every low water and never goes cold.',
+  },
+  {
+    id: 'ember-bellows', name: 'The Ember Bellows', region: 'ember', x: 3950, y: 2650,
+    icon: 'bellows', tone: '#c6542c',
+    blurb: 'A stone bellows that breathes with the earth and warms every kiln on the ridge.',
+  },
+  {
+    id: 'icehouse', name: 'The Icehouse', region: 'moonfrost', x: 5300, y: 3900,
+    icon: 'icehouse', tone: '#7b9fc4',
+    blurb: 'A low dome of blue ice with a door that only opens at the coldest hour.',
   },
 ];
 
